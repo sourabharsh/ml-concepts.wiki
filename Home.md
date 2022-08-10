@@ -11,7 +11,7 @@ Result???? I wasn’t able to clear any of the first 5–7 interviews but then I
 
 I have created a website called ml-concepts.com with a compilation of all the important topics.
 
-I highly recommend everyone to have a look at ml-concepts.com. It would definitely help you in cracking a typical data science interview. with all the folks who are crazy around the data science buzz and want to get it or wants to switch to a better company.
+I highly recommend everyone to have a look at https://ml-concepts.com. It would definitely help you in cracking a typical data science interview. with all the folks who are crazy around the data science buzz and want to get it or wants to switch to a better company.
 In future, as the content is not really my forte. I will work on where I really shine. I’ll add links to other important websites/blogs/websites which one should visit to learn them. I’ll also be adding an example of ML projects that one should get their hands dirty with before their interviews.
 
 
